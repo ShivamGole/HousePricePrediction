@@ -1,0 +1,35 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+*.egg-info/
+
+# Virtual environments
+.venv/
+backend/.venv/
+backend/project/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+*.env
+backend/.env
+
+# Editor settings
+.vscode/
+.idea/
+
+# Build artifacts
+build/
+dist/
+
+# Logs
+*.log
+
+# Large artifacts kept out of Git
+backend/model.pkl
